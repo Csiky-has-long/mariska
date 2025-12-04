@@ -1,0 +1,92 @@
+body{
+background-size: 100%;
+background-image:url(813322-marijuana-weed-420-drugs.jpg);
+backdrop-filter: blur(0px);
+font-family: "Science Gothic", sans-serif;
+
+}
+.grid-container{
+    display: grid;
+    width: 1900px;
+    grid-template-columns: 1fr  3fr 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: 
+    "header header header"
+    "aside1 main aside2"
+    "footer footer footer"
+    ;
+}
+@media screen and (max-width: 800px) {
+    .grid-container {
+        width: 100%;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "header"
+            "aside1"
+            "main"
+            "aside2"
+            "footer";
+    }
+}
+
+.header{
+    background-color: green;
+    grid-area: header;
+    text-align: center;
+    height: 200px;
+    font-size: 30px;
+    
+}
+.aside1{
+    grid-area: aside1;
+    padding: 40px;
+    text-align: center;
+}
+.main{
+    margin-top: 20px;
+    background-color: green;
+    grid-area: main;
+    padding: 60px;
+    text-align: center;
+    border-radius: 20px;
+    font-size: 30px;
+}
+.aside2{
+    grid-area: aside2;
+    padding: 40px;
+    text-align: center;
+}
+.footer{
+    grid-area: footer;
+    padding: 40px;
+    text-align: center;
+}
+
+.wrapper {
+  perspective: 800px;
+}
+
+.logo {
+  width: 150px;
+  transform-style: preserve-3d;
+  animation: spin 5s linear infinite;
+  height: 150px;
+  display: block;
+  margin: auto;
+  position:static
+}
+
+@keyframes spin {
+  from { transform: rotateY(0deg); }
+  to   { transform: rotateY(360deg); }
+}
+.add{
+    height: 500px;
+    width: auto;
+    border-radius: 15px;
+}
+.add2{
+    height: 500px;
+    width: auto;
+    border-radius: 15px;
+}
